@@ -1,6 +1,13 @@
 {
     "releases": [
         {
+            "version": "1.8.5",
+            "date": "December 6th, 2026",
+            "gameVersion": "3.0.1.24371",
+            "logFile": "1.8.5.html",
+            "download": "https://notd.am/assets/mapReleases/NOTD_Aftermath_1.8.5.w3x"
+        },
+        {
             "version": "1.8.4",
             "date": "March 27th, 2026",
             "gameVersion": "2.0.4.23556",

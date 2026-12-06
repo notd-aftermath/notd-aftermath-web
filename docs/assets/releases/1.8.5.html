@@ -1,0 +1,119 @@
+<h2>Patch summary</h2>
+
+<ul>
+<li>Bonnie and Clyde return</li>
+<li>Balance changes for Chapter 3: Magnificent Bastards when there are 4 players alive or less</li>
+<li>MK-2 Nano Processor now castable</li>
+<li>Restored the new weapon skins</li>
+<li>Polishing</li>
+</ul>
+
+<h2>Patch details</h2>
+
+<h3>Gameplay Changes</h3>
+
+<ul>
+<li>Bonnie and Clyde have a chance to spawn instead of Cerberus and Mundus if certain requirements are met. For the handful of players who have fought them before, this will be a blast from the past. For the rest, it will be a chance to see the original idea behind Cerberus and Mundus before they got nerfed and renamed.</li>
+<li>In Chapter 3: Magnificent Bastards, the number of some enemy spawns that used to be the same regardless of how many players were alive, is now reduced when there are 4 players alive or less. This includes Flesh Composites, Leviathans and random bosses. The fewer the players, the fewer the spawns.</li>
+<li>In Chapter 3: Magnificent Bastards, while the EM Sphere is charging, engineer and delta NPCs will spawn with extra items when there are 4 players alive or less.</li>
+<li>[Combat Engineer] MK-2 Nano Processor is now castable. Hotkey is Q-R. Auto-casting also works, provided the CE has at least 100 mana. People can still drain the CE by right-clicking him, regardless of how much mana he has left.</li>
+<li>[Force Recon] The Unmanned Aerial Vehicle can no longer carry Marine Corpses, Surveillance Sentries and Aviation Fuel.</li>
+<li>[Assaultman] Increased starting armor from 1 to 3.</li>
+<li>[MQ-3 Predator] The Predator won't get any bonus from armor items, but it can still carry them as disabled items and won't get a temporary move speed debuff when picking them up or dropping them off.</li>
+<li>Delta Force will be even more careful not to detonate the Lyganesh explosives when friendlies are too close.</li>
+<li>The health of landed Cobras won't be set to maximum when a pilot takes control of them, including NPC pilots during the airfield defense mission.</li>
+<li>Raptors can no longer air strike their target quicker than expected when called close to the map edge.</li>
+<li>Changed Prestige's passive bonus from +2% max mana per point to a flat +5 mana per point.</li>
+<li>As is the case with all other units, the move speed of parasites, player heroes and pets can be reduced all the way to 0 if enough slows are applied.</li>
+<li>System Purge now has a chance to remove Disease inflicted by Parasite Mounds. Until now, it could only remove Disease inflicted by Flesh Composites.</li>
+<li>Grab Nearest Item won't work if the item is obscured by the fog of war.</li>
+<li>Improved the fight-or-flight AI of civilian NPCs.</li>
+<li>Civilian NPCs will keep the ability to attack until the start of the convoy mission. Until now, this ability was removed earlier, when they grouped up in town. Their attack ability will still get removed prematurely if they get damaged by a Flesh Composite.</li>
+<li>When units leave the area of effect of White Phosphorus Rounds, Eris, Medusa or Shiva radiation, they will immediately stop taking damage, instead of after a couple of seconds. The move speed debuff still lingers as before. This is a result of reworking the abilities to fix multiple bugs (see below).</li>
+<li>Immortals won't respawn if killed by a Satchel Charge.</li>
+<li>Units get blown to pieces when killed by explosions. This won't prevent Immortals from respawning (unless the explosion was caused by a claymore, chain explosive or satchel), but it will make them unable to attack for the first 2.3 seconds after respawning, while they rise from the ground.</li>
+<li>Increased the chance to get the Roshan pet from 3.6% to 5.5%. The chance is now the same as it was before the frog, stag and rat pets were added in 2020.</li>
+<li>Increased Roshan's acquisition range from 100 to 250.</li>
+<li>The armor bonus from Pet Souls increases by 1 for every 10 souls, up to 22. However, units can no longer carry more than one such item. As before, the pet itself doesn't get the armor bonus - only units that pick up the Pet Soul after the pet dies.</li>
+</ul>
+
+<h3>Visual & Sound Changes</h3>
+
+<ul>
+<li>Restored the new weapon skins from 1.8.3, including a new weapon skin for Rifleman/IUL/FR. Weapon models created by epsilon.</li>
+<li>A new sound effect will play when the Minoses spawn in Chapter 2: Nightstalkers.</li>
+<li>A new sound effect will play when Osiris blinks for the first time.</li>
+<li>Changed the Shiva launch sound.</li>
+<li>Changed the sound effects for equipping and unequipping armor.</li>
+<li>Polished various helicopter animations and visuals.</li>
+<li>The neutral bunnies that can randomly spawn in Ravenholm at the beginning of the game will no longer appear on the minimap as black dots.</li>
+<li>During Chapter 3: Magnificent Bastards, the NPC helicopters will spawn for the 160th SOAR (the light blue AI player), as originally intended.</li>
+</ul>
+
+<h3>Quality of Life Changes</h3>
+
+<ul>
+<li>[Flamethrower] The hero's acquisition range will match his attack range, regardless of the level of Mk2 Fuel Transmission. Unless the player changed their acquisition range manually (with the -ar command).</li>
+<li>[Forward Observer] TOT Mission will get delayed during chapter transitions.</li>
+<li>[Assaultman] MD5 mines can be detonated on unpathable terrain.</li>
+<li>Pistols can be used on unpathable terrain.</li>
+<li>Shotguns can be used on unpathable terrain. However, this only works when using Combat Assistance (Z-Z), and not when clicking the shotgun in the inventory.</li>
+<li>The duration of Sprint and Rapid Fire gets paused during chapter transitions.</li>
+<li>When a unit with a full inventory is ordered to pick up an item, it will go to the item, and then attempt to stack it into its inventory, for example shotgun shells into a shotgun, magazines into an ammunition box, etc.</li>
+</ul>
+
+<h3>Squashed Bugs</h3>
+
+<ul>
+<li>Reworked Nanosteel Net via fully custom-written script. This fixes issues such as targets being teleported to the caster when flying over certain locations, and Monofilament Cartridge being unusable on netted units.</li>
+<li>Nanosteel Net's armor debuff can no longer get removed earlier than intended when multiple nets were cast on the same unit.</li>
+<li>[Assaultman] MD5 mines should no longer occasionally fail to stun targets. Flying and mechanical units remain immune to this stun.</li>
+<li>[Assaultman] Killing your own unit with an MD5 can no longer cause Article 15.</li>
+<li>[Assaultman] Fixed a bug where a few of the kills done with MD5s wouldn't be credited to the AM player.</li>
+<li>[Assaultman] Trees won't shake before the HEDP missile hits them.</li>
+<li>[Machine Gunner] If the player dies while using Ammunition Feed, the ability's sound effects won't play and the player won't end up with 100 rounds.</li>
+<li>[Forward Observer] Orbital Artillery's damage timing matches the timing of the visual effects.</li>
+<li>[Forward Observer] Fire Mission won't hit 1 second too early during Deathmatch.</li>
+<li>[Forward Observer] Kills made by White Phosphorus Rounds are credited to the FO, grant hero experience and can cause Article 15.</li>
+<li>[Infantry Unit Leader] Request Gunship Support won't issue any orders to helicopters that were taken over by a player's Pilot.</li>
+<li>[Infantry Unit Leader] Request Gunship Support won't play an extra sound effect when cast on units.</li>
+<li>[MQ-3 Predator] Units will no longer keep getting pushed away while the Predator is repairing them.</li>
+<li>The player can no longer use the Humvee without a driver after the driver died to radiation or White Phosphorus Rounds.</li>
+<li>The Humvee will no longer occasionally fail to move for no reason.</li>
+<li>When certain non-marine units attempt to take control of the Humvee, a message will appear explaining that they may be willing to get in if there's a driver, as intended.</li>
+<li>Units killed by radiation or White Phosphorus Rounds can no longer drop items that are supposed to disappear on death.</li>
+<li>Fixed a bug where an item sound effect could be heard after some NPCs die, e.g. Golf marines.</li>
+<li>Fixed a rare bug where one of the units in a control group wouldn't execute any new order until it finished executing its previous order.</li>
+<li>When NPC engineers spawn while the EM Sphere is charging, they won't idle for a few seconds if no delta operator NPCs spawned with them.</li>
+<li>Fixed a recent bug where Apache helicopters had Critical Strike.</li>
+<li>Fixed a visual effects bug when using two Transceivers on two different targets at the same time.</li>
+<li>Units that spawn with an armor item will not get slowed down for a few seconds after spawning, as if they just picked up the armor.</li>
+<li>Fixed a bug where Golf Company units could inflict ailments if they died just before their projectile reached the target.</li>
+<li>Fixed a visual bug with the height of the Laser Designator VFX.</li>
+<li>Fixed a bug that could cause the bunnies during the minigame at the end of Chapter 3: Lost Cause to occasionally head for Ravenholm.</li>
+<li>Fixed a rare bug where an ailment could fail to be applied.</li>
+<li>Lt. Rasczak and the convoy Flamethrower can medkit other units, as intended.</li>
+<li>Fixed a bug where no experience would be awarded for the convoy mission if there was a long delay between the convoy trucks reaching the end of their route.</li>
+<li>Fixed a bug where the windy weather at Order 66 nuke sites would last for 10 minutes instead of 1.</li>
+<li>Order 66 can no longer nuke some players twice, and others not at all.</li>
+<li>The effects of the Hold Position (X-X) officer ability won't get removed prematurely if the ability was used repeatedly in quick succession. Also updated the tooltip.</li>
+<li>Fixed a bug where Rifleman and Assaultman's reload time was longer than intended during Deathmatch.</li>
+<li>The Cloud can no longer get stuck attacking a unit, unable to damage it. Note that civilian NPCs will run from clouds now, thanks to the improvements to their fight-or-flight AI.</li>
+<li>Fixed a bug where some units were unable to attack mechanical units, Residence 41 and the airfield tower. It was especially noticeable when super parasites got stuck at the tower during airfield defense.</li>
+<li>The M242 Chain Gun will stop shooting if its operator enters a vehicle.</li>
+<li>Major Grimes will explain Article 15 in Boot Camp when someone gets one for the first time, as intended.</li>
+<li>Health bars won't occasionally disappear after Prometheus dies.</li>
+<li>Fixed a visual bug where enemies attacking a unit suffering from Infection would also get the Infection's visual effect on them.</li>
+<li>Zulus should no longer be able to occasionally walk through the fence at the sheep pen.</li>
+</ul>
+
+<h3>Other</h3>
+
+<ul>
+<li>A few more radio chat lines will take into account the number of players before triggering, meaning they won't trigger if there is only 1 player alive.</li>
+<li>Added marine reactions to the item they get from Care Package.</li>
+<li>The -tl command now also pings players who died within the last 30 seconds. Dead players have a special minimap icon added to their ping, to differentiate from living players.</li>
+<li>Players who have tampered with the map or their save codes, are now subject to the automatic stripping of their medals and prestige, an experience cap of 80,000, and being exposed as cheaters via in-game text.</li>
+<li>Plugged various memory leaks.</li>
+<li>Restored the ambient sounds to what they were before WC3 patch 3.0.</li>
+</ul>
